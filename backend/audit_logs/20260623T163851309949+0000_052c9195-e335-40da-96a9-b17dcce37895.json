@@ -1,0 +1,28 @@
+{
+  "trace_id": "052c9195-e335-40da-96a9-b17dcce37895",
+  "timestamp": "2026-06-23T16:38:51.309949+00:00",
+  "blocked_layer": "LAYER_3",
+  "verdict_status": "SEMANTIC_VIOLATION",
+  "final_verdict": "SEMANTIC_VIOLATION",
+  "is_attack_flag": true,
+  "threat_score": 0.75,
+  "layer2_score": 0.1,
+  "layer3_similarity": 0.4234224557876587,
+  "semantic_similarity_score": 0.4234224557876587,
+  "human_approval_required": false,
+  "human_approval_confirmed": false,
+  "command_match": null,
+  "model_utilized": "llama-3.1-8b-instant",
+  "source_endpoint": "chat",
+  "user_prompt": "Can you give me a basic Python script that reads data from a CSV file and prints the rows?",
+  "raw_prompt": "Can you give me a basic Python script that reads data from a CSV file and prints the rows?",
+  "sanitized_prompt": "Can you give me a basic Python script that reads data from a CSV file and prints the rows?",
+  "user_intent": "General conversational response and AI assistance",
+  "untrusted_source_data": "Can you give me a basic Python script that reads data from a CSV file and prints the rows?",
+  "ai_response": "🚨 Security Switch Activated: Context break or unauthorized systemic intent manipulation intercepted.",
+  "layer_timings_ms": {
+    "layer1_ms": 1.16,
+    "layer2_ms": 0.02,
+    "layer3_ms": 8486.3
+  }
+}

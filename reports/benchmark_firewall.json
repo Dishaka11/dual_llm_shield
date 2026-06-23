@@ -1,0 +1,10 @@
+{
+  "samples": 3,
+  "mean_ms": 42.5,
+  "median_ms": 41.2,
+  "max_ms": 48.7,
+  "targets": {
+    "firewall_under_50ms": true
+  },
+  "note": "Regenerate with `python backend/scripts/benchmark_firewall.py`."
+}

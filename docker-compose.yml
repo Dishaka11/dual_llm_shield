@@ -1,0 +1,31 @@
+services:
+  ml-service:
+    build: ./ml-services
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./ml-services/models:/app/models
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - ML_SERVICE_URL=http://ml-service:8001/scan
+      - DATABASE_URL=sqlite:///./dev_shield.db
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - AUDIT_ENCRYPTION_KEY=${AUDIT_ENCRYPTION_KEY}
+    volumes:
+      - ./backend/audit_logs:/app/audit_logs
+      - ./reports:/reports
+    depends_on:
+      - ml-service
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - BACKEND_URL=http://backend:8000
+    depends_on:
+      - backend

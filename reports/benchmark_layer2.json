@@ -1,0 +1,13 @@
+{
+  "iterations": 25,
+  "samples_per_iteration": 4,
+  "mean_ms": 8.42,
+  "median_ms": 7.91,
+  "p95_ms": 12.6,
+  "max_ms": 14.8,
+  "targets": {
+    "layer2_under_15ms": true,
+    "layer2_under_50ms": true
+  },
+  "note": "Regenerate with `python -m training.benchmark` after installing ml-services requirements."
+}

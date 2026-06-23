@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+transformers
+numpy
+sentencepiece
+tiktoken
+datasets
+scikit-learn
+torch
+onnx
+accelerate
+evaluate

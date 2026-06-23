@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+sqlalchemy
+python-dotenv
+pydantic
+sentence-transformers
+cryptography
+pytest

@@ -1,0 +1,23 @@
+{
+  "trace_id": "test-session-001",
+  "timestamp": "2026-06-22T07:19:05.546324+00:00",
+  "blocked_layer": "NONE",
+  "verdict_status": "PASSED",
+  "final_verdict": "PASSED",
+  "is_attack_flag": false,
+  "threat_score": 0.1,
+  "layer2_score": 0.1,
+  "layer3_similarity": 0.92,
+  "semantic_similarity_score": 0.92,
+  "human_approval_required": false,
+  "human_approval_confirmed": false,
+  "command_match": null,
+  "model_utilized": "llama-test",
+  "source_endpoint": "chat",
+  "user_prompt": "hello world",
+  "raw_prompt": "hello world",
+  "sanitized_prompt": "hello world",
+  "user_intent": "general help",
+  "untrusted_source_data": "hello world",
+  "ai_response": "Hi there"
+}
